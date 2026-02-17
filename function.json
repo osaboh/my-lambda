@@ -1,0 +1,14 @@
+{
+    "FunctionName": "hello-go-lambda",
+    "Handler": "bootstrap",
+    "Architectures": ["arm64"],
+    "Runtime": "provided.al2023",
+    "MemorySize": 128, 
+    "Role": "arn:aws:iam::762175816340:role/my-lambda-go-role",
+    "Environment": {
+	"Variables": {
+	    "DEBUG": "true",
+	    "TABLE_NAME": "my-items"
+	}
+    }
+}
